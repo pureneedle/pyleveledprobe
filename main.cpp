@@ -28,27 +28,19 @@ void digit_sum() {
     (void)total;
 }
 
-void merge_text() {
-    std::string a = "quiet";
-    std::string b = "stone";
-    std::string joined = a + "_" + b;
-    (void)joined;
-}
-
 extern "C" int vivid_ember();
-extern "C" void amber_prism();
-extern "C" void clever_prism();
-extern "C" void lunar_kite();
-extern "C" void frost_prism();
+extern "C" void swift_quartz();
+extern "C" void verdant_vale();
+extern "C" void gentle_maple();
+extern "C" void vivid_prism();
 
 int main() {
     is_prime();
     alternate_sum();
     digit_sum();
-    merge_text();
-    amber_prism();
-    clever_prism();
-    lunar_kite();
-    frost_prism();
+    swift_quartz();
+    verdant_vale();
+    gentle_maple();
+    vivid_prism();
     return vivid_ember();
 }
